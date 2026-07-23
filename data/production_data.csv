@@ -1,0 +1,6 @@
+Machine,Planned_Time,Downtime,Ideal_Cycle_Time,Total_Produced,Good_Produced
+Machine A,480,35,0.50,850,835
+Machine B,480,50,0.45,900,885
+Machine C,480,20,0.55,780,770
+Machine D,480,65,0.48,820,800
+Machine E,480,15,0.52,760,755
